@@ -12,59 +12,60 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial;
+font-family:Arial, Helvetica, sans-serif;
 }
 
 body{
-background:#f4f6fb;
+background:#f6f8fc;
+color:#333;
 }
 
 /* Navbar */
 
 .navbar{
-background:#0b3d91;
-color:white;
-padding:15px 8%;
 display:flex;
 justify-content:space-between;
 align-items:center;
+padding:15px 8%;
+background:#0f172a;
+color:white;
 }
 
 .navbar a{
 color:white;
 text-decoration:none;
 margin-left:20px;
-font-size:15px;
 }
 
 /* Hero */
 
 .hero{
-background:linear-gradient(120deg,#0b3d91,#2563eb);
-color:white;
 text-align:center;
 padding:120px 20px;
+background:linear-gradient(120deg,#2563eb,#1e3a8a);
+color:white;
 }
 
 .hero h1{
-font-size:42px;
+font-size:48px;
 margin-bottom:10px;
 }
 
 .hero button{
+margin-top:20px;
 padding:12px 25px;
 border:none;
 background:white;
-color:#0b3d91;
+color:#1e3a8a;
+border-radius:6px;
 font-weight:bold;
-border-radius:5px;
 cursor:pointer;
 }
 
 /* Services */
 
 .services{
-padding:70px 8%;
+padding:80px 8%;
 text-align:center;
 }
 
@@ -72,31 +73,31 @@ text-align:center;
 display:flex;
 flex-wrap:wrap;
 justify-content:center;
-gap:20px;
+gap:25px;
 margin-top:40px;
 }
 
 .service-box{
 background:white;
 padding:25px;
-width:250px;
+width:260px;
 border-radius:10px;
-box-shadow:0 5px 15px rgba(0,0,0,0.1);
+box-shadow:0 6px 20px rgba(0,0,0,0.08);
 }
 
-/* Download Section */
+/* Download */
 
 .download{
-padding:70px 8%;
+padding:80px 8%;
 background:#eef2ff;
 text-align:center;
 }
 
 .download-container{
 display:flex;
-flex-wrap:wrap;
 justify-content:center;
-gap:20px;
+flex-wrap:wrap;
+gap:25px;
 margin-top:40px;
 }
 
@@ -105,7 +106,7 @@ background:white;
 padding:30px;
 width:260px;
 border-radius:10px;
-box-shadow:0 5px 15px rgba(0,0,0,0.1);
+box-shadow:0 6px 20px rgba(0,0,0,0.08);
 }
 
 .download-box button{
@@ -114,14 +115,43 @@ padding:10px 20px;
 border:none;
 background:#2563eb;
 color:white;
-border-radius:5px;
+border-radius:6px;
 cursor:pointer;
+}
+
+/* Pricing */
+
+.pricing{
+padding:80px 8%;
+text-align:center;
+}
+
+.price-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+margin-top:40px;
+}
+
+.price-box{
+background:white;
+padding:30px;
+width:260px;
+border-radius:10px;
+box-shadow:0 6px 20px rgba(0,0,0,0.08);
+}
+
+.price-box h2{
+color:#2563eb;
+margin:10px 0;
 }
 
 /* Contact */
 
 .contact{
-padding:70px 8%;
+padding:80px 8%;
+background:#f1f5f9;
 text-align:center;
 }
 
@@ -136,7 +166,7 @@ width:100%;
 padding:12px;
 margin-top:10px;
 border:1px solid #ddd;
-border-radius:5px;
+border-radius:6px;
 }
 
 .contact button{
@@ -147,14 +177,14 @@ border:none;
 background:#2563eb;
 color:white;
 font-size:16px;
-border-radius:5px;
+border-radius:6px;
 cursor:pointer;
 }
 
 /* Footer */
 
 footer{
-background:#111;
+background:#0f172a;
 color:white;
 text-align:center;
 padding:20px;
@@ -170,12 +200,13 @@ padding:20px;
 
 <div class="navbar">
 
-<h2>MySoft</h2>
+<h2>MySoftware</h2>
 
 <div>
 <a href="#">Home</a>
 <a href="#services">Services</a>
 <a href="#download">Download</a>
+<a href="#pricing">Pricing</a>
 <a href="#contact">Contact</a>
 </div>
 
@@ -186,13 +217,11 @@ padding:20px;
 
 <section class="hero">
 
-<h1>Accounting & Business Software</h1>
+<h1>Accounting Software Solutions</h1>
 
-<p>Download Tally & Busy software for your business</p>
+<p>Download & Manage Tally and Busy Software Easily</p>
 
-<br>
-
-<button onclick="location.href='#download'">Download Now</button>
+<button onclick="location.href='#download'">Download Software</button>
 
 </section>
 
@@ -207,17 +236,17 @@ padding:20px;
 
 <div class="service-box">
 <h3>Tally Setup</h3>
-<p>Install and configure Tally software for your business.</p>
+<p>Install & configure accounting software.</p>
 </div>
 
 <div class="service-box">
 <h3>Busy Software</h3>
-<p>Complete GST accounting solution.</p>
+<p>GST ready accounting software solution.</p>
 </div>
 
 <div class="service-box">
-<h3>ERP Solution</h3>
-<p>Advanced ERP software for business management.</p>
+<h3>ERP Integration</h3>
+<p>Advanced ERP system for business.</p>
 </div>
 
 </div>
@@ -225,7 +254,7 @@ padding:20px;
 </section>
 
 
-<!-- Download Software -->
+<!-- Download -->
 
 <section class="download" id="download">
 
@@ -234,23 +263,79 @@ padding:20px;
 <div class="download-container">
 
 <div class="download-box">
+
 <h3>Tally Software</h3>
-<p>Download latest version of TallyPrime.</p>
+
+<p>Download latest version.</p>
 
 <a href="https://tallysolutions.com/download/" target="_blank">
-<button>Download Tally</button>
+
+<button>Download</button>
+
 </a>
 
 </div>
 
-
 <div class="download-box">
+
 <h3>Busy Software</h3>
+
 <p>Download BUSY accounting software.</p>
 
 <a href="https://busy.in/download/" target="_blank">
-<button>Download Busy</button>
+
+<button>Download</button>
+
 </a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Pricing -->
+
+<section class="pricing" id="pricing">
+
+<h2>Pricing Plans</h2>
+
+<div class="price-container">
+
+<div class="price-box">
+
+<h3>Basic</h3>
+
+<h2>₹9999</h2>
+
+<p>Single User</p>
+
+<p>Tally Installation</p>
+
+</div>
+
+<div class="price-box">
+
+<h3>Standard</h3>
+
+<h2>₹14999</h2>
+
+<p>Multi User</p>
+
+<p>Busy Setup</p>
+
+</div>
+
+<div class="price-box">
+
+<h3>Premium</h3>
+
+<h2>₹19999</h2>
+
+<p>ERP Integration</p>
+
+<p>Full Support</p>
 
 </div>
 
@@ -269,7 +354,7 @@ padding:20px;
 
 <input type="text" placeholder="Your Name">
 
-<input type="email" placeholder="Your Email">
+<input type="email" placeholder="Email">
 
 <textarea rows="4" placeholder="Message"></textarea>
 
@@ -282,7 +367,7 @@ padding:20px;
 
 <footer>
 
-<p>© 2026 MySoft Company</p>
+<p>© 2026 MySoftware Company</p>
 
 </footer>
 
